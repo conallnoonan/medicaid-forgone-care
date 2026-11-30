@@ -69,7 +69,7 @@ The Affordable Care Act allowed states to extend Medicaid to adults with incomes
 
 **Research question.** Did states that expanded Medicaid see a larger decline in cost-related forgone care among low-income adults than states that did not?
 
-The question matters for two reasons. Forgone care is a direct measure of whether coverage translates into access, which is the policy goal of an expansion. And Medicaid eligibility remains an active policy debate, so evidence on what coverage changes do is relevant to current decisions. [Add citations to the prior literature on Medicaid expansion and access to care here.]
+The question matters for two reasons. Forgone care is a direct measure of whether coverage translates into access, which is the policy goal of an expansion. Prior work using a difference-in-differences design has linked expansion to increased access to care among low-income adults, including improved financial behavior such as paying credit card bills in full (Baten et al., 2024), but that study covers adults aged 45-64 below 100% of the poverty line in a different survey, so it leaves open whether the pattern holds for the broader low-income working-age population. And Medicaid eligibility remains an active policy debate, so evidence on what coverage changes do is relevant to current decisions.
 
 # How the outcome comes about
 
@@ -290,6 +290,8 @@ All results come from a scripted pipeline in the project repository (`R/00_setup
 #| results: asis
 cat("Data: Centers for Disease Control and Prevention (CDC), Behavioral Risk Factor Surveillance System Survey Data, 2011-2019, <https://www.cdc.gov/brfss/>. Accessed with the `brfssdata` R package (Masum, 2026). Expansion dates: KFF, *Status of State Action on the Medicaid Expansion Decision*, <https://www.kff.org/medicaid/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/>.")
 ```
+
+Literature: Baten, R. B. A., Noman, A., & Rahman, M. N. (2024). Affordable Care Act Medicaid expansion, access to health care, and financial behavior of the United States adults. *Journal of Public Health Policy, 45*, 740-756. <https://doi.org/10.1057/s41271-024-00522-0>
 
 Software: R with the `tidyverse`, `survey`, `srvyr`, `fixest`, `broom`, `here` and `brfssdata` packages.
 
